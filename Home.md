@@ -1,3 +1,3 @@
-Welcome to the BeastFighter wiki!
-This will be my first page.  
-How does this look?
+Welcome to the Beast Fighter wiki!
+
+Beast Fighter is a Java Applet turn based dueling video game.
