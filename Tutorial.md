@@ -22,7 +22,7 @@ Attacks are actions in which a Beasts may make during your turn. Often an Attack
 
 Active Beasts are represented by an orange border around the portrait. Active Beasts are the only Beasts that may use an Attack. Attacks from an opposing Active Beast will likely affect your active Beast, but not the Inactive Beasts. Cards will affect only the Active Beast. Inactive Beasts are represented by a dark red boarder around their portrait. Inactive beasts are held in reserve until they become Active.
 
-Beasts: Viewed:
+**Beasts: Viewed:**
 
 A Beasts may be made the Viewed Beast by clicking on their portrait. However, as can be seen by the border around their portrait, Viewed Beasts are not always the Active Beast. Only Active Beasts can Attack. 
 
