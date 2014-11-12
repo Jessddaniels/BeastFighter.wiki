@@ -20,7 +20,7 @@ Attacks are actions in which a Beasts may make during your turn. Often an Attack
 
 **Beasts: Active vs Inactive:**
 
-Active Beasts are represented by an orange border around the portrait. Active Beasts are the only Beasts that may use an Attack. Attacks from an opposing Active Beast will likely affect the opposing active Beast, but not the Inactive Beasts. Cards will affect only the active Beast. Inactive Beasts are represented by a dark red board around their portrait. Inactive beasts are held in reserve until they become Active.
+Active Beasts are represented by an orange border around the portrait. Active Beasts are the only Beasts that may use an Attack. Attacks from an opposing Active Beast will likely affect your active Beast, but not the Inactive Beasts. Cards will affect only the Active Beast. Inactive Beasts are represented by a dark red boarder around their portrait. Inactive beasts are held in reserve until they become Active.
 
 Beasts: Viewed:
 
@@ -28,7 +28,7 @@ A Beasts may be made the Viewed Beast by clicking on their portrait. However, as
 
 **Cards:**
 
-Cards represents actions that may be done before an Active Beast's attack. A Player has five cards, whose name is shown in the Player's top corner. By clicking on a Card's name, that Card may become the active Card. The active Card is displayed for viewing below a Player's hand. Using a card generally requires a Beast to have a required amount of Spirit. A Card may be played by the Active Beast, if the Beast has sufficient Spirit, by clicking on the active Card's display. Only one card may be used each turn. Hand's are replaced each turn.
+Cards represents actions that may be done before an Active Beast's Attack. A Player has five Cards, whose names are shown in the Player's top corner. By clicking on a Card's name, that Card may become the active Card. The active Card is displayed for viewing below a Player's hand. Using a Card generally requires a Beast to have a required amount of Spirit. A Card may be played by the Active Beast, if the Beast has sufficient Spirit, by clicking on the active Card's display. Only one card may be used each turn. Hand's are replaced each turn.
 
 **Battle Text:**
 
@@ -36,4 +36,4 @@ Actions taken in the game are often described in the Battle Text Window, between
 
 **Beginning the Game:**
 
-The game begins with each player receiving randomly selected Cards, Beasts and turn order. The Player selected to go first will pick their Active Beast. Then the second Player will select their Active Beast. Then the game will being as normal, except that the first player may not use Cards their first turn. In this way, the second player has more control over the initial Beast pairing and has the first opportunity to use Cards. This is to offset the first Player's advantage of being the first to Attack.
+The game begins with each player receiving randomly selected Cards, Beasts and turn order. The Player selected to go first will pick their Active Beast. Then the second Player will select their Active Beast. Then the game will begin as normal, except that the first player may not use Cards their first turn. In this way, the second player has more control over the initial Beast pairing and has the first opportunity to use Cards. This is to offset the first Player's advantage of being the first to Attack.
