@@ -1,2 +1,2 @@
-This will be a discussion of the programming.
+The program starts with the creation of the Java Applet "JessMonster.java". 
 
