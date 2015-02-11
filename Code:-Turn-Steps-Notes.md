@@ -27,6 +27,7 @@ At any time
     Player may activate a monster's attack, ending the turn.  
     Player may activate the rest button, ending the turn.  
 ## Update end of turn  
+Check status lists for statuses that have a saving roll. Check for success, else trigger status.
 Clear all dice and temporary die variables.  
 For each monster, lower health to be no greater than max health.  
 ## Activate other player's turn  
