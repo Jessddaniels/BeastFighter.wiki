@@ -19,7 +19,8 @@
 ###4. Bramble Snare  
 **Cost**: 15  
 **Dice**: 2 Spirit, 2 Experience  
-**Effect**: 10 Combat DMG, 10 Energy DMG 
+**Effect**: 
+**Special**: gives ensnare-- -5 combat per turn, savings roll 3 Combat Dice 
 
 ###5. Stampede    
 **Cost**: 25  
@@ -40,7 +41,7 @@
 ###8. Toxic Spores
 **Cost**: 20  
 **Dice**: 2 Health, 2 Combat  
-**Effect**: 20 Health DMG, 40 Energy DMG   
+**Effect**: 10 Max Health DMG, 15 Health DMG  
 
 ###9. Lifeblood Bomb  
 **Cost**: 25  
