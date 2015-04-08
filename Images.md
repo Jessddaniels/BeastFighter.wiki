@@ -1,4 +1,1 @@
-Images used in this game do not belong to me. They have been borrowed from free to use websites like Pixabay or Morguefile.
-
-Pixabay:
-HeadSlap.jpg
+Some images used in this game do not belong to me. They have been borrowed from free to use websites like Pixabay or Morguefile. I am in the process of replacing borrowed images with my own images.
